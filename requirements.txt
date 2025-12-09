@@ -1,0 +1,5 @@
+streamlit>=1.25.0
+folium
+plotly
+pandas
+streamlit-folium
